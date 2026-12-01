@@ -1,4 +1,4 @@
-# 📊 Anomaly Detection — Real-Time Data Stream Analysis
+# 📊 Anomaly Detection — Data Stream Analysis
 
 Sistema di rilevamento di anomalie per l'analisi di flussi di dati provenienti da sensori in tempo reale, sviluppato per individuare deviazioni significative rispetto ai comportamenti attesi.
 
