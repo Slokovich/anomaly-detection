@@ -1,15 +1,29 @@
-Posizionarsi nella cartella src dove sarà presente il Makefile e scrivere su terminale il comando make all per compilare e make run per runnare.
+## ⚙️ Configurazione e avvio
 
-All'interno della directory TestGenerator/src vi è un header con i parametri configurabili per il percorso del file CSV e il numero di sensori e sampleTime da analizzare.
+### Compilazione ed esecuzione
+Posizionati nella cartella `src` (dove si trova il `Makefile`) ed esegui da terminale:
 
-All'interno della directory SUD/AverageAndCovariance/src vi è un header con il parametro configurabile per la grandezza della finestra temporale.
+- **`make all`** — compila il progetto.
+- **`make run`** — avvia l'esecuzione.
 
-All'interno della directory Monitors/NonFunctional/AverageAnomalyTime vi è un header con il parametro configurabile per il tempo massimo di calcolo dell'anomalia.
+---
 
-All'interno della directory Monitors/NonFunctional/CovarianceAnomalyTime vi è un header con il parametro configurabile per il tempo massimo di calcolo dell'anomalia.
+### Parametri configurabili (Header)
+I principali parametri del sistema sono definiti nei rispettivi file header:
 
-All'interno della directory Monitors/Functional/NullDataAnomal vi è un header con il parametro configurabile per la grandezza massima della finestra dei valori NULL consecutivi.
-
-All'interno della directory SUD/AverageAnomalyPresence vi è un header con il parametro configurabile per la soglia di anomaly.
-
-All'interno della directory SUD/CovarianceAnomalyPresence vi è un header con il parametro configurabile per la soglia di anomaly.
+* **Generatore di test (`TestGenerator/src`)**
+  * Percorso del file CSV
+  * Numero di sensori
+  * `sampleTime` da analizzare
+* **SUD — Media e covarianza (`SUD/AverageAndCovariance/src`)**
+  * Dimensione della finestra temporale
+* **SUD — Presenza anomalia sulla media (`SUD/AverageAnomalyPresence`)**
+  * Soglia di anomalia
+* **SUD — Presenza anomalia sulla covarianza (`SUD/CovarianceAnomalyPresence`)**
+  * Soglia di anomalia
+* **Monitor non funzionale — Tempo anomalia media (`Monitors/NonFunctional/AverageAnomalyTime`)**
+  * Tempo massimo di calcolo dell'anomalia
+* **Monitor non funzionale — Tempo anomalia covarianza (`Monitors/NonFunctional/CovarianceAnomalyTime`)**
+  * Tempo massimo di calcolo dell'anomalia
+* **Monitor funzionale — Dati nulli (`Monitors/Functional/NullDataAnomal`)**
+  * Numero massimo di valori `NULL` consecutivi
